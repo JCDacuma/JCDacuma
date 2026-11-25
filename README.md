@@ -82,7 +82,7 @@ Commitment to Growth
 Continuously improving my technical skills by exploring new tools, frameworks, and best practices in web development.
 
 Quality and Efficiency
-Focused on writing clean, maintainable code and optimizing applications for performance, scalability, and long-term reliability.
+Focused on writing clean, maintainable code and optimizing web applications for performance, scalability, and long-term reliability.
 
 Collaboration and Communication
 Able to work effectively in team environments, contributing ideas and collaborating with designers, developers, and stakeholders to achieve project goals.
