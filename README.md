@@ -153,14 +153,20 @@ Dedicated to transforming complex requirements into efficient, user-focused solu
 
 <div align="center">
 
-## AI can write the code.<br>It takes a builder to make it matter.
+<blockquote>
+<h2>“AI can write the code.<br>It takes a builder to make it matter.”</h2>
+</blockquote>
 
-Every great product starts with a real problem and someone who cares enough to solve it.<br>
-The tools will keep changing, but the drive to build won't.
+<p><i>Every great product starts with a real problem and someone who cares enough to solve it.<br>
+The tools will keep changing, but the drive to build won't.</i></p>
 
-Stay curious &nbsp;•&nbsp; Think deeper &nbsp;•&nbsp; Keep building
+<p><b>Stay curious &nbsp;•&nbsp; Think deeper &nbsp;•&nbsp; Keep building</b></p>
 
-**🤝 Got an idea? Let's make it real.**<br>
-Thanks for stopping by! I'm open to projects and collaborations where software and AI make people's work and lives better.
+<br>
+
+<h3>🤝 Got an idea? Let's make it real.</h3>
+
+<p>Thanks for stopping by! I'm open to projects and collaborations<br>
+where software and AI make people's work and lives better.</p>
 
 </div>
