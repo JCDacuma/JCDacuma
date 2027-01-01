@@ -103,39 +103,51 @@ Able to work effectively in team environments, contributing ideas and collaborat
 Analytical Problem-Solving
 Dedicated to transforming complex requirements into efficient, user-focused solutions that add real value to organizations and end-users.
 
-----
-
-##  Technical Experience
-
-###  Full-Stack Architecture & System Design
-*I specialize in building end-to-end web applications that bridge the gap between complex business requirements and clean, user-centric solutions. My experience is centered on architectural reliability, security, and performance.*
-
-*   **ERP & Operations:** Experience building systems that streamline business processes, including tools for employee attendance, workforce tracking, and resource management.
-*   **Inventory & Asset Management:** Experience in building real-time tracking systems for retail and supply chain operations, including QR code integration and automated stock synchronization.
-*   **Logistics & Order Optimization:** Developed intelligent queuing systems to optimize delivery routing, order fulfillment, and logistics coordination.
-*   **Financial & Data Tracking:** Experience creating robust financial dashboards for monitoring sales, pricing, and customer balance management, ensuring data integrity and accurate reporting.
-
-###  Secure Authentication & Identity Management
-*I prioritize security by implementing robust, industry-standard authentication patterns to protect user data and maintain session integrity.*
-
-*   **Authentication & Session Management:** Experience implementing secure, industry-standard authentication patterns, including cookie-based sessions (Laravel Sanctum) and stateless API communication (JWT/OAuth 2.0).
-*   **Verification Systems:** Experience building multi-factor security layers, including OTP-based verification via SMS and Email to ensure high-trust interactions.
-*   **Biometric Integration:** Experience incorporating secure access methods like face recognition and fingerprint authentication to enhance user security and streamline identity verification.
 
 ---
 
-##  Current Focus
+## Current Focus
 
-Full-Stack Versatility: Strengthening backend expertise across both Laravel (PHP 8+) and Django (Python) frameworks to build high-performance, scalable web systems.
+*Growing as a full-stack developer who builds secure, scalable and intelligent solutions that deliver real impact.*
 
-API Excellence: Designing and integrating secure, robust RESTful APIs with a focus on advanced authentication (JWT, OAuth2) and strict data validation.
+**Full-Stack Versatility:** Strengthening backend expertise across both Laravel (PHP 8+) and Django (Python) frameworks to build high-performance, scalable web systems.
 
-Scalable Solutions: Developing comprehensive web and e-commerce platforms, including complex inventory management, order tracking, and payment gateway integrations.
+**System Architecture & Design:** Designing maintainable systems using monolithic, modular monolith, microservices, decoupled, event-driven and layered (MVC) architectures.
 
-Modern Frontend Development: Building highly responsive, component-driven user interfaces using React.js and modern styling frameworks like Tailwind CSS.
+**AI Integration:** Building smarter applications with the OpenAI, Claude and Gemini APIs, and exploring LangChain and Retrieval-Augmented Generation (RAG) for more relevant, context-aware responses.
 
-Code Quality: Committed to writing clean, maintainable code by applying SOLID principles, design patterns, and consistent refactoring practices to ensure long-term project sustainability.
+**Workflow Automation:** Using n8n, Make and Zapier to connect services, reduce repetitive tasks and streamline business processes.
 
+**API Excellence:** Designing and integrating secure, robust RESTful APIs with a focus on advanced authentication (JWT, OAuth2), strict data validation, rate limiting and idempotency.
+
+**Scalable Solutions:** Developing comprehensive web and e-commerce platforms, including complex inventory management and order tracking.
+
+**Payment Integration:** Integrating payment gateways such as GCash, PayPal, Google Pay and more to support secure, convenient online transactions.
+
+**Modern Frontend Development:** Building highly responsive, component-driven user interfaces using React.js, Next.js and modern styling frameworks like Tailwind CSS.
+
+**Code Quality:** Committed to writing clean, maintainable code by applying SOLID, DRY and KISS principles, design patterns and consistent refactoring practices to ensure long-term project sustainability.
+
+----
+
+
+## Technical Experience
+
+### Full-Stack Architecture & System Design
+*I build end-to-end web applications that turn complex business requirements into clean, user-centric solutions, with a focus on reliability, security and performance.*
+
+* **ERP & Operations:** Built systems that streamline business processes, including employee attendance, workforce tracking and resource management.
+* **Inventory & Asset Management:** Built real-time tracking for retail and supply chain operations, with QR code integration and automated stock synchronization.
+* **Logistics & Order Optimization:** Developed intelligent queuing systems for delivery routing, order fulfillment and logistics coordination.
+* **Financial & Data Tracking:** Created dashboards for monitoring sales, pricing and customer balances, supporting data integrity and accurate reporting.
+* **Payments:** Integrated payment gateways such as GCash, PayPal and Google Pay for online transactions.
+
+### Secure Authentication & Identity Management
+*I apply industry-standard security practices to protect user data and maintain session integrity.*
+
+* **Authentication & Sessions:** Implemented secure authentication and session management using Laravel Sanctum, JWT and OAuth 2.0.
+* **Verification Systems:** Built multi-factor security with OTP verification via SMS and email.
+* **Biometric Integration:** Incorporated face recognition and fingerprint authentication to strengthen and simplify identity verification.
 
 ---
 
