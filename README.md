@@ -56,6 +56,17 @@
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
+### AI Integration & Automation
+![OpenAI API](https://img.shields.io/badge/-OpenAI%20API-412991?style=for-the-badge)
+![Claude API](https://img.shields.io/badge/-Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Gemini API](https://img.shields.io/badge/-Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/-Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+![Zapier](https://img.shields.io/badge/-Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+![LLM](https://img.shields.io/badge/-LLM%20Integration-4B32C3?style=for-the-badge)
+![RAG](https://img.shields.io/badge/-RAG-0A7E8C?style=for-the-badge)
+
 </div>
 
 ---
@@ -128,9 +139,18 @@ Code Quality: Committed to writing clean, maintainable code by applying SOLID pr
 
 <div align="center">
 
-### 💭 *"The art of programming is the art of organizing complexity."*
-<small>- Edsger W. Dijkstra</small>
+### 💭 *"AI can write the code. It takes a builder to make it matter."*
 
-**Thanks for stopping by! I’m always open to discussing new projects, collaborative opportunities, or simply exchanging insights on the latest in tech.**
+**Every great product starts with a real problem and someone who cares enough to solve it.**
+
+Stay curious &nbsp;•&nbsp; Think deeper &nbsp;•&nbsp; Keep building
+
+---
+
+### 🤝 Got an Idea? Let's Make It Real.
+
+**Thanks for stopping by! I'm open to new projects and collaborations where software and AI make people's work and lives better.**
+
+*The tools will keep changing. The drive to build won't.*
 
 </div>
