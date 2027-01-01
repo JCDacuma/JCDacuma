@@ -153,9 +153,7 @@ Dedicated to transforming complex requirements into efficient, user-focused solu
 
 <div align="center">
 
-<blockquote>
-<h2>“AI can write the code.<br>It takes a builder to make it matter.”</h2>
-</blockquote>
+<h3>“AI can write the code.<br>It takes a builder to make it matter.”</h3>
 
 <p><i>Every great product starts with a real problem and someone who cares enough to solve it.<br>
 The tools will keep changing, but the drive to build won't.</i></p>
@@ -164,7 +162,7 @@ The tools will keep changing, but the drive to build won't.</i></p>
 
 <br>
 
-<h3>🤝 Got an idea? Let's make it real.</h3>
+<h4>🤝 Got an idea? Let's make it real.</h4>
 
 <p>Thanks for stopping by! I'm open to projects and collaborations<br>
 where software and AI make people's work and lives better.</p>
