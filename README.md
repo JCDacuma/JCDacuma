@@ -1,6 +1,6 @@
 <div align="center">
 
-<h3>Hello, I'm Jauie Canon 👋</h3>
+<h1>Hello, I'm Jauie Canon </h1>
 
 <code><b>Full-Stack Web Developer</b></code>
 <br>
