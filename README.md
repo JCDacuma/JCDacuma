@@ -1,14 +1,8 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=1600&pause=600&color=E2E8F0&center=true&vCenter=true&width=435&lines=Hello+I+am+Jauie+Canon;Full-Stack+Web+Developer;Building+Modern+Web+Apps" alt="Typing SVG" />
-</h1>
+<h1 align="center">Hello, I'm Jauie Canon</h1>
 
-
-<div align="center">
-
-###  Full-Stack Web Developer
-###  Building modern, responsive & scalable web applications
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1600&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;I+build+smarter+with+AI;Adaptable+to+new+challenges;Always+curious%2C+always+exploring;Ready+to+learn+what's+next;I+turn+ideas+into+working+products;Open+to+new+collaborations" alt="Full-Stack Web Developer who builds with AI, adapts to new challenges, stays curious, is ready to learn, turns ideas into working products and is open to collaborations" />
+</p>
 
 ---
 
@@ -139,18 +133,14 @@ Code Quality: Committed to writing clean, maintainable code by applying SOLID pr
 
 <div align="center">
 
-### 💭 *"AI can write the code. It takes a builder to make it matter."*
+## AI can write the code.<br>It takes a builder to make it matter.
 
-**Every great product starts with a real problem and someone who cares enough to solve it.**
+Every great product starts with a real problem and someone who cares enough to solve it.<br>
+The tools will keep changing, but the drive to build won't.
 
 Stay curious &nbsp;•&nbsp; Think deeper &nbsp;•&nbsp; Keep building
 
----
-
-### 🤝 Got an Idea? Let's Make It Real.
-
-**Thanks for stopping by! I'm open to new projects and collaborations where software and AI make people's work and lives better.**
-
-*The tools will keep changing. The drive to build won't.*
+**🤝 Got an idea? Let's make it real.**<br>
+Thanks for stopping by! I'm open to projects and collaborations where software and AI make people's work and lives better.
 
 </div>
