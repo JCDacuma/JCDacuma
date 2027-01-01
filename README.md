@@ -1,13 +1,13 @@
 <div align="center">
 
-<h2>Hello, I'm Jauie Canon </h2>
+<h1>Hello, I'm Jauie Canon</h1>
 
 <code><b>Full-Stack Web Developer</b></code>
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=1800&pause=1200&color=FFFFFF&center=true&vCenter=true&width=500&height=30&lines=I+build+smarter+with+AI;Adaptable+to+new+challenges;Always+curious%2C+always+exploring;Ready+to+learn+what's+next;I+turn+ideas+into+working+products;Open+to+new+collaborations" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=1800&pause=1200&color=000000&center=true&vCenter=true&width=500&height=30&lines=I+build+smarter+with+AI;Adaptable+to+new+challenges;Always+curious%2C+always+exploring;Ready+to+learn+what's+next;I+turn+ideas+into+working+products;Open+to+new+collaborations" alt="I build with AI, adapt to new challenges, stay curious, am ready to learn, turn ideas into working products and am open to collaborations" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=22&duration=1800&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=40&lines=I+build+smarter+with+AI;Adaptable+to+new+challenges;Always+curious%2C+always+exploring;Ready+to+learn+what's+next;I+turn+ideas+into+working+products;Open+to+new+collaborations" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=22&duration=1800&pause=1200&color=000000&center=true&vCenter=true&width=600&height=40&lines=I+build+smarter+with+AI;Adaptable+to+new+challenges;Always+curious%2C+always+exploring;Ready+to+learn+what's+next;I+turn+ideas+into+working+products;Open+to+new+collaborations" alt="I build with AI, adapt to new challenges, stay curious, am ready to learn, turn ideas into working products and am open to collaborations" />
 </picture>
 
 </div>
